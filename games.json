@@ -1,0 +1,17 @@
+[
+  {
+	"name": "Space Adventure",
+	"path": "C:/Games/SpaceAdventure/SpaceAdventure.exe",
+	"icon": "res://icons/space.png"
+  },
+  {
+	"name": "Zombie Run",
+	"path": "C:/Games/ZombieRun/ZombieRun.exe",
+	"icon": "res://icons/zombie.png"
+  },
+  {
+	"name": "Puzzle Quest",
+	"path": "C:/Games/PuzzleQuest/PuzzleQuest.exe",
+	"icon": "res://icons/puzzle.png"
+  }
+]
